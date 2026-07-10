@@ -1,0 +1,259 @@
+:root {
+  --bg: #f3faf1;
+  --surface: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #16a34a;
+  --primary-dark: #15803d;
+  --border: #d1d5db;
+  --shadow: 0 20px 40px rgba(15, 23, 42, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1140px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.site-header {
+  background: linear-gradient(135deg, #22c55e 0%, #16a34a 100%);
+  color: white;
+  padding: 1.5rem 0;
+}
+
+.site-header h1,
+.site-header p {
+  margin: 0;
+}
+
+.site-header .container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.button {
+  border: none;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 0.9rem 1.5rem;
+  font-weight: 600;
+}
+
+.button-primary {
+  background: var(--primary);
+  color: white;
+}
+
+.button-secondary {
+  background: rgba(255, 255, 255, 0.18);
+  color: white;
+}
+
+.button-link {
+  background: transparent;
+  color: var(--primary-dark);
+  padding: 0.5rem 0.75rem;
+}
+
+.hero-card {
+  background: white;
+  border-radius: 24px;
+  padding: 2rem;
+  margin: -3rem auto 2rem;
+  box-shadow: var(--shadow);
+}
+
+.login-panel {
+  margin-bottom: 2rem;
+}
+
+.login-card {
+  background: white;
+  border-radius: 24px;
+  padding: 1.75rem;
+  box-shadow: var(--shadow);
+}
+
+.user-area {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.login-card label {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.login-card input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  font: inherit;
+}
+
+.map-preview {
+  margin-top: 1.25rem;
+}
+
+.map-preview iframe {
+  width: 100%;
+  min-height: 240px;
+  border: none;
+  border-radius: 18px;
+}
+
+.location-note {
+  margin-top: 1rem;
+  color: var(--muted);
+}
+
+.products-section,
+.cart-panel {
+  margin-bottom: 2rem;
+}
+
+.products-section h2,
+.cart-header h2,
+.order-form h3 {
+  margin-top: 0;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.25rem;
+}
+
+.product-card {
+  background: white;
+  border-radius: 18px;
+  padding: 1rem;
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.product-card h3,
+.product-card p,
+.product-card .price {
+  margin: 0;
+}
+
+.price {
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.product-card button {
+  margin-top: auto;
+}
+
+.cart-panel {
+  position: fixed;
+  top: 90px;
+  right: 1rem;
+  width: min(380px, calc(100% - 2rem));
+  max-height: calc(100vh - 120px);
+  background: white;
+  border-radius: 24px;
+  box-shadow: var(--shadow);
+  padding: 1.25rem;
+  overflow-y: auto;
+  z-index: 20;
+}
+
+.hidden {
+  display: none;
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.cart-items {
+  margin: 1rem 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.cart-item {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0.75rem;
+  padding: 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.cart-item-info {
+  display: grid;
+  gap: 0.35rem;
+}
+
+.cart-item-controls {
+  display: grid;
+  gap: 0.5rem;
+  justify-items: end;
+}
+
+.cart-item button,
+.order-form button {
+  width: 100%;
+}
+
+.order-form label {
+  display: grid;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.order-form input,
+.order-form textarea {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  font: inherit;
+}
+
+.order-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #ecfdf5;
+  border: 1px solid #86efac;
+  color: #166534;
+  border-radius: 16px;
+}
+
+@media (max-width: 760px) {
+  .site-header .container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .cart-panel {
+    position: static;
+    width: 100%;
+    max-height: none;
+    margin-top: 2rem;
+  }
+}

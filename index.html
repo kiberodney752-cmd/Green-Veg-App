@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Green Veg App</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <link rel="alternate icon" href="icon-alt.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <div>
+          <h1>Green Veg App</h1>
+          <p>Order fresh vegetables from local growers and get them delivered to your door.</p>
+        </div>
+        <div id="user-area" class="user-area">
+          <span id="user-greeting" class="user-greeting">Welcome, Guest</span>
+          <button id="login-button" class="button button-secondary">Login</button>
+        </div>
+        <button id="view-cart-button" class="button button-secondary">View Cart</button>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="hero-card">
+        <div>
+          <h2>Fresh, seasonal, and locally sourced.</h2>
+          <p>Choose from a curated selection of vegetables, adjust quantities, and place your order in seconds.</p>
+        </div>
+      </section>
+
+      <section id="login-panel" class="login-panel hidden">
+        <div class="login-card">
+          <h2>Sign in to order</h2>
+          <p>Use your phone and email, and save your guaranteed delivery location for faster checkout.</p>
+          <form id="login-form" class="order-form">
+            <label>
+              Email
+              <input type="email" id="login-email" required placeholder="you@example.com" />
+            </label>
+            <label>
+              Phone
+              <input type="tel" id="login-phone" required placeholder="+2547XXXXXXXX" />
+            </label>
+            <label>
+              Delivery location
+              <input type="text" id="login-location" required placeholder="Street, area, or neighborhood" />
+            </label>
+            <button type="submit" class="button button-primary">Save details</button>
+          </form>
+          <p id="location-note" class="location-note hidden">Your guaranteed delivery location is saved for reuse on future orders.</p>
+          <div id="map-preview" class="map-preview hidden">
+            <h3>Delivery location preview</h3>
+            <iframe id="location-map" title="Google Map preview" loading="lazy"></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="products-section">
+        <h2>Vegetable Market</h2>
+        <div id="product-grid" class="product-grid"></div>
+      </section>
+
+      <aside id="cart-panel" class="cart-panel hidden">
+        <div class="cart-header">
+          <h2>Your Cart</h2>
+          <button id="close-cart" class="button button-link">Close</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-summary">
+          <p>Subtotal: <strong id="cart-total">$0.00</strong></p>
+          <p class="commission-note">Commission: <strong id="commission-amount">Ksh 150</strong> to <strong id="commission-recipient">0796985061</strong></p>
+          <button id="checkout-button" class="button button-primary">Checkout</button>
+        </div>
+        <form id="order-form" class="order-form hidden">
+          <h3>Delivery Info</h3>
+          <label>
+            Name
+            <input type="text" id="customer-name" required placeholder="Your name" />
+          </label>
+          <label>
+            Phone
+            <input type="tel" id="customer-phone" required placeholder="Phone number" />
+          </label>
+          <label>
+            Address
+            <textarea id="customer-address" required placeholder="Delivery address"></textarea>
+          </label>
+          <label>
+            Payment method
+            <select id="payment-method">
+              <option value="cod">Cash on delivery</option>
+              <option value="mpesa">M-Pesa</option>
+            </select>
+          </label>
+          <label id="mpesa-number-field" class="hidden">
+            M-Pesa phone number
+            <input type="tel" id="mpesa-phone" placeholder="+2547XXXXXXXX" />
+          </label>
+          <button type="submit" class="button button-primary">Place Order</button>
+        </form>
+        <div id="order-message" class="order-message hidden"></div>
+      </aside>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

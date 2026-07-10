@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-label="Green Veg App alternate icon">
+  <defs>
+    <linearGradient id="basketGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22c55e" />
+      <stop offset="100%" stop-color="#15803d" />
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="48" fill="#ecfdf5" />
+  <path d="M80 180c0 22 18 40 40 40s40-18 40-40H80z" fill="url(#basketGradient)" />
+  <path d="M72 144c0-24 20-44 44-44h24c24 0 44 20 44 44v8H72v-8z" fill="#f8fafc" />
+  <path d="M96 120c0-16 13-28 28-28s28 12 28 28v12H96v-12z" fill="#d9f99d" />
+  <path d="M108 92a20 20 0 0 1 40 0v12H108V92z" fill="#84cc16" />
+  <path d="M120 64c-22 0-40 18-40 40h16c0-13 11-24 24-24s24 11 24 24h16c0-22-18-40-40-40z" fill="#22c55e" />
+</svg>
